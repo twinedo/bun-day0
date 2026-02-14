@@ -1,0 +1,16 @@
+{
+  "name": "bun-day0",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "scripts": {
+    "dev": "bun --watch server.ts",
+    "start": "bun server.ts"
+  }
+}
